@@ -3,6 +3,7 @@ import RequireAuth from './components/RequireAuth.jsx';
 import Login from './pages/Login.jsx';
 import Register from './pages/Register.jsx';
 import Home from './pages/Home.jsx';
+import UserCenter from './pages/UserCenter.jsx';
 
 export default function App() {
   return (
@@ -15,6 +16,14 @@ export default function App() {
         element={
           <RequireAuth>
             <Home />
+          </RequireAuth>
+        }
+      />
+      <Route
+        path="/user-center"
+        element={
+          <RequireAuth>
+            <UserCenter />
           </RequireAuth>
         }
       />
