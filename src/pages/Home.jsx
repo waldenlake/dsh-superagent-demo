@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useAuth } from '../lib/auth.jsx';
 
 const perks = [
@@ -54,7 +55,11 @@ export default function Home() {
           </div>
 
           <div className="flex items-center gap-4">
-            <div className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white/80 py-1.5 pl-1.5 pr-4 shadow-sm backdrop-blur">
+            <Link
+              to="/user-center"
+              title="用户中心"
+              className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white/80 py-1.5 pl-1.5 pr-4 shadow-sm backdrop-blur transition hover:border-brand-300"
+            >
               <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-brand-700 text-sm font-bold text-white">
                 {initials}
               </span>
@@ -64,7 +69,7 @@ export default function Home() {
                 </p>
                 <p className="text-xs text-slate-500">{user?.email}</p>
               </div>
-            </div>
+            </Link>
             <button
               onClick={logout}
               className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:border-rose-300 hover:bg-rose-50 hover:text-rose-600"
