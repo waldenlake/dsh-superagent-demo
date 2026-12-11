@@ -74,6 +74,15 @@ export default function Login() {
           onChange={handleChange}
         />
 
+        <div className="flex justify-end text-sm">
+          <Link
+            to="/forgot-password"
+            className="font-medium text-brand-600 hover:text-brand-700"
+          >
+            忘记密码？
+          </Link>
+        </div>
+
         <button
           type="submit"
           disabled={submitting}
